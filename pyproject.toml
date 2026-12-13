@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools==75.8.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "color-event-camera-emulator"
+version = "0.1.0"
+description = "RGB frame interpolation and color event generation for ROBOVIS 2024"
+requires-python = ">=3.10,<3.13"
+dependencies = ["torch==2.6.0", "numpy==1.26.4", "opencv-python-headless==4.11.0.86"]
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.5", "gdown==5.2.0", "matplotlib==3.10.1"]
+
+[project.scripts]
+color-event-emulator = "color_event_camera_emulator.cli:main"
+
+[tool.setuptools]
+license-files = ["LICENSE", "third_party/*-LICENSE"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

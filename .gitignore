@@ -1,0 +1,12 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.pixi/
+build/
+install/
+log/
+dist/
+weights/*
+!weights/README.md
+results/
+*.npz

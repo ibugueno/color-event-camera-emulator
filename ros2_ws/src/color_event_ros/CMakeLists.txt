@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(color_event_ros)
+find_package(ament_cmake REQUIRED)
+install(PROGRAMS emulator_node.py DESTINATION lib/${PROJECT_NAME} RENAME emulator_node)
+install(PROGRAMS offline_bag.py DESTINATION lib/${PROJECT_NAME} RENAME offline_bag)
+ament_package()

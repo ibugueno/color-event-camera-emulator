@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this emulator, please cite the original publication."
+title: "Color Event-Based Camera Emulator"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Bugueno-Cordova
+    given-names: Ignacio
+  - family-names: Campusano
+    given-names: Miguel
+  - family-names: Guaman-Rivera
+    given-names: Robert
+  - family-names: Verschae
+    given-names: Rodrigo
+preferred-citation:
+  type: conference-paper
+  title: "A Color Event-Based Camera Emulator for Robot Vision"
+  collection-title: "Communications in Computer and Information Science"
+  conference:
+    name: "ROBOVIS 2024"
+  volume: 2077
+  year: 2024
+  publisher:
+    name: Springer, Cham
+  doi: 10.1007/978-3-031-59057-3_24
+  authors:
+    - family-names: Bugueno-Cordova
+      given-names: Ignacio
+    - family-names: Campusano
+      given-names: Miguel
+    - family-names: Guaman-Rivera
+      given-names: Robert
+    - family-names: Verschae
+      given-names: Rodrigo

@@ -1,0 +1,6 @@
+{
+  "red": {"positive": 0.2, "negative": 0.2},
+  "green": {"positive": 0.2, "negative": 0.2},
+  "blue": {"positive": 0.2, "negative": 0.2},
+  "mono": {"positive": 0.2, "negative": 0.2}
+}

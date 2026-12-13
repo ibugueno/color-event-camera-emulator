@@ -1,0 +1,6 @@
+# Third-party software
+
+- FLAVR, by Tarun Kalluri, Deepak Pathak, Manmohan Chandraker and Du Tran, is vendored under Apache 2.0 in `interpolation/flavr`. Source snapshot `ee17951c69ec27ce8dfe38254f4b7fdbe08d4fba`. The import path and encoder bias scoping were adjusted for packaging and mixed factor model loading. The encoder preserves the upstream TorchVision and PyTorch Video provenance comments, and the network preserves the upstream CAIN attribution. [FLAVR](https://github.com/tarun005/FLAVR) · [License](third_party/FLAVR-LICENSE)
+- v2e, by SensorsINI and contributors including Yuhuang Hu, Shih-Chii Liu and Tobi Delbruck, supplied the numerical primitives and event algorithm. `event_generation/v2e_math.py` uses the local upstream checkout at `63e2189`. The optional reference backend imports an independently installed v2e checkout. [v2e](https://github.com/SensorsINI/v2e) · [License](third_party/v2e-LICENSE)
+- Pretrained checkpoints retain their original provenance and are obtained separately. The download script checks SHA-256 against the recovered project files.
+- ROS 1 prototype interface and qualitative rendering conventions were recovered from the project history. Release review should confirm the maintainers, the license for project-authored material, and any rights needed for distributing artifacts outside this local repository.
